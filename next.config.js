@@ -5,6 +5,15 @@
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // archived portfolio (v2): keep live, keep out of search results
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+    ];
+  },
   images: {
     remotePatterns: [
       {
