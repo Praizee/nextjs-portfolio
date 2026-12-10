@@ -22,6 +22,8 @@ export const metadata = {
     // google: "-l_9xMDmPYXcaA9WW6Xv3IoS2AqNaAzn1B6lTKIndpU", // for vercel
     google: "q_gak-J1lGaJGfTDefA3U-pidifSLpy_BtiN7Aqzvt4", // for is-a.dev
   },
+  // archived portfolio (v2): keep live, keep out of search results
+  robots: { index: false, follow: false },
   referrer: "origin-when-cross-origin",
   keywords: [
     "Stephen",
